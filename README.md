@@ -79,7 +79,7 @@ The project analyzes 9,994 order lines from the Superstore dataset covering 2014
 - Dashboard.png — Dashboard preview
 
 ## Dataset
-Sample Superstore dataset sourced from Kaggle.
+Sample Superstore dataset sourced from Kaggle: [Superstore Dataset Final](https://www.kaggle.com/datasets/vivek468/superstore-dataset-final).
 
 ## Author
 Sharanya Burra

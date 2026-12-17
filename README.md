@@ -14,7 +14,7 @@ The project analyzes 9,994 order lines from the Superstore dataset covering 2014
 
 ## Dashboard Preview
 
-![Retail Sales Dashboard](Dashboard.png)
+![Retail Sales Dashboard](./Dashboard.png)
 
 ## Key Performance Indicators
 
